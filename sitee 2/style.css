@@ -1,0 +1,53 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+}
+
+.banner{
+    height: 100vh;
+
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    color: white;
+}
+
+.conteudo h1{
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.conteudo p{
+    font-size: 22px;
+    margin-bottom: 30px;
+}
+
+.botao{
+    text-decoration: none;
+
+    background-color: white;
+    color: #333;
+
+    padding: 12px 25px;
+
+    border-radius: 8px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.botao:hover{
+    background-color: #333;
+    color: white;
+}
